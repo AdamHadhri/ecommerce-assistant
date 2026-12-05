@@ -78,8 +78,8 @@ projet_boutique/
 
 ### 2. Clone & Install Dependencies
 ```bash
-git clone https://github.com/<your-username>/<your-repo-name>.git
-cd <your-repo-name>
+git clone [https://github.com/<your-username>/<your-repo-name>.git](https://github.com/AdamHadhri/ecommerce-assistant)
+cd ecommerce-assistant
 uv sync
 ```
 
